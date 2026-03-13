@@ -42,8 +42,3 @@ A métrica principal de sucesso foi a **PR-AUC (Precision-Recall Area Under Curv
 ### Insights Chave
 * **Otimização de Threshold:** Identificamos que o limiar padrão de 0.5 não é o ideal. Ajustando para valores entre 0.25 e 0.40, conseguimos capturar mais fraudes sem elevar os falsos positivos.
 * **Fracasso do Undersampling:** O método NearMiss provou-se inviável para este dataset, resultando em perda crítica de informação.
-
-## 🛠️ Como Utilizar
-1. Instale as dependências: `pip install -r requirements.txt`
-2. Carregue o modelo e os scalers utilizando o `joblib`.
-3. Utilize o método `predict_new_transaction` para realizar inferências.
